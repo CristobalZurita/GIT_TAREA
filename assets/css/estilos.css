@@ -1,0 +1,247 @@
+:root {
+    /*  Header */
+    --verde-oscuro: #5d9f34c1; 
+    --verde: #6bd572; 
+    --blanco: hsl(0, 0%, 100%);
+    --rojo-suave: #6b0c3e; 
+    --fondo: #16bb2f35;
+    --negro-footer: #212529; 
+    --gris-texto: #adb5bd; 
+}
+
+body {
+    background: var(--fondo);
+}
+
+.header-titulo {
+    color: var(--verde);
+    font-weight: 700;
+}
+
+/* Estilos  Navbar (Oscuro)  */
+.bg-custom {
+    
+    background-color: var(--verde-oscuro) !important;
+}
+
+/* Logo */
+.navbar-brand.header-titulo {
+    color: var(--rojo-suave) !important; 
+    font-weight: 800;
+}
+
+/* Enlaces de Navegación */
+.navbar .nav-link {
+    color: var(--blanco) !important; 
+    transition: color 0.3s ease; 
+    font-weight: 500; 
+}
+
+.navbar .nav-link:hover {
+    color: var(--rojo-suave) !important; 
+}
+
+/* Iconos de Redes Sociales en el Navbar */
+.nav-social-icon {
+    margin-left: 15px;
+    font-size: 1.2rem;
+    color: var(--blanco) !important; 
+    transition: color 0.3s;
+}
+
+.nav-social-icon:hover {
+    color: var(--rojo-suave) !important;
+}
+
+/*  Estilos de Carrusel, Noticias y Catálogo (Visibilidad)  */
+
+.carousel-img {
+    height: 600px; 
+    object-fit: contain; 
+    width: 400%;
+    
+
+    
+}
+
+.noticia-img-fit {
+    height: 150px; 
+    object-fit: contain;
+    width: 100%;
+}
+
+/* controla  imagen del Catálogo */
+.producto-img-fit {
+    height: 250px; 
+    object-fit: cover;
+    width: 100%;
+    border-top-left-radius: 12px; 
+    border-top-right-radius: 12px;
+}
+
+/* Estilos de Footer  */
+footer.bg-dark {
+    background-color: var(--negro-footer) !important;
+    color: var(--gris-texto) !important;
+}
+
+.text-custom-title {
+    color: var(--verde); 
+    font-weight: 700;
+}
+
+footer a {
+    color: var(--gris-texto); 
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--rojo-suave) !important; 
+}
+
+.footer-social-icon {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.footer-social-icon:hover {
+    color: var(--rojo-suave) !important;
+}
+
+/* Estilos de Producto y Botones  */
+.producto-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-success {
+    background-color: var(--verde) !important;
+    border-color: var(--verde) !important;
+    border-radius: 20px;
+}
+
+.btn-success:hover {
+    background-color: #246a28 !important; 
+    border-color: #246a28 !important;
+}
+
+.btn-outline-danger {
+    color: var(--rojo-suave);
+    border-color: var(--rojo-suave);
+    border-radius: 20px;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--rojo-suave);
+    color: white;
+}
+
+.btn-outline-custom {
+    color: var(--rojo-suave);
+    border-color: var(--rojo-suave);
+    border-radius: 25px;
+    padding: 10px 30px;
+    font-weight: 600;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--rojo-suave);
+    color: white;
+}
+
+.text-custom-link {
+    color: var(--rojo-suave);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.text-custom-link:hover {
+    text-decoration: underline;
+}
+
+/* Botón de WhatsApp  */
+.whatsapp-float-round {
+    background: var(--verde); 
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    font-size: 28px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px; 
+    text-align: center;
+    border-radius: 50%;
+    z-index: 1050; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s;
+}
+
+.whatsapp-float-round:hover {
+    background: #128C7E; 
+}
+
+/*css modo decorativo imagenes */
+.img-nosotros {
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 14px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.6),
+        rgba(255,255,255,0.2)
+    );
+    padding: 10px;
+}
+
+/* Hover suave */
+.img-nosotros:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand.header-titulo {
+    background: linear-gradient(
+        90deg,
+        var(--verde),
+        #280323,
+        var(--rojo-suave)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+
+/* Efecto unificado para todas las imágenes principales */
+.img-nosotros, 
+.carousel-img, 
+.producto-img-fit,
+.noticia-img-fit {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    /* El padding y el gradient son opcionales, 
+       quitalos si prefieres que la imagen ocupe todo el espacio */
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.6),
+        rgba(255,255,255,0.2)
+    );
+    padding: 5px; 
+}
+
+/* Hover suave unificado */
+.img-nosotros:hover, 
+.carousel-img:hover, 
+.producto-card:hover .producto-img-fit, /* Efecto al pasar por la tarjeta */
+.noticia-img-fit:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
+    z-index: 10; /* Para que la imagen del carrusel resalte sobre lo demás */
+}

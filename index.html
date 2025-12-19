@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería Italiana - Inicio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand header-titulo me-4" href="#">
+                <i class="fas fa-birthday-cake me-2"></i> Pasteleria Italiana
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#listaProductos">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center me-3">
+                    <a href="#" class="text-white nav-social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white nav-social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fas fa-shopping-cart"></i> Carrito <span class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    </div>
+    <!--carrusel sistema automatico-->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000"
+        data-bs-pause="false">
+        <br>
+        <br>
+        <br>
+        <br>
+        <!--carrusel imagenes -->
+        <div class="container mb-5 carrusel-sm">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="assets/img/1.jpg" class="d-block w-100 carousel-img" alt="Pan de Pascua">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity">
+                            <h5>Novedad: Pan de Pascua Premium</h5>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/3.jpg" class="d-block w-100 carousel-img" alt="Panqueque chocolate negro">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity">
+                            <h5>Panqueque Chocolate: ¡El más vendido!</h5>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/6.jpg" class="d-block w-100 carousel-img" alt="Torta milhoja">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity">
+                            <h5>Torta Milhoja: Sabor Tradicional</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <!--Nosotros-->
+        <div class="pt-5 mt-5"></div>
+        <h3 class="header-titulo text-center mt-4 mb-3">Nuestra Historia</h3>
+
+        <div class="container my-5 py-4" id="nosotros">
+            <div class="text-center"
+                style="background: #ffffffb5; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); padding: 2rem 1rem;">
+
+                <div class="row justify-content-center align-items-center mb-4">
+                    <div class="col-12 col-md-4 mb-3">
+                        <img src="assets/img/logo2.png" alt="logo" class="img-nosotros">
+                    </div>
+
+                    <div class="col-12 col-md-4 mb-3">
+                        <img src="assets/img/panadero_1.jpg" alt="panadero" class="img-nosotros">
+                    </div>
+
+                    <div class="col-12 col-md-4 mb-3">
+                        <img src="assets/img/maestranza_1.jpg" alt="maestranza" class="img-nosotros">
+                    </div>
+                </div>
+
+                <h3 class="header-titulo mb-3 text-center" style="color: #222;">
+                    Fundada en 1940 en calle von Schoeders
+                </h3>
+
+                <p class="text-center">
+                    Antigua oficina maestranza, volviéndose famosa entre los habitantes de Viña del Mar por su apetecido
+                    hojaldre relleno con crema sabor bocado. A lo largo de los años se ha mantenido su calidad y gran
+                    variedad de sabores caseros y artesanales, tortas como hechas en casa.
+                </p>
+                <button class="btn btn-outline-custom">Leer Más</button>
+            </div>
+            <div class="container my-5 py-4">
+            </div>
+        </div>
+
+        <h2 class="text-center mb-5 header-titulo">Novedades y Noticias</h2>
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="assets/img/4.jpg" class="card-img-top noticia-img-fit" alt="Tarta de fresas">
+                    <div class="card-body">
+                        <small class="text-muted">Julio 23, 2025</small>
+                        <h5 class="card-title text-uppercase">Decora tus Pasteles Personalizados</h5>
+                        <p class="card-text">Desde ahora también puedes decorar tu torta como gustes y sorprender en tu
+                            próxima celebración. ¡Mira todos los detalles!</p>
+                        <a href="#" class="text-custom-link">Leer más...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://pasteleriavienesa.cl/wp-content/uploads/2025/01/rapi-uber.jpg"
+                        class="card-img-top noticia-img-fit" alt="Logos Rappi y Uber Eats">
+                    <div class="card-body">
+                        <small class="text-muted">Enero 2, 2025</small>
+                        <h5 class="card-title text-uppercase">¡Ya estamos en Uber Eats y Rappi!</h5>
+                        <p class="card-text">Iniciamos el 2025 con excelentes noticias, contamos con nuevo servicio para
+                            que endulces tus días al alcance de un clic.</p>
+                        <a href="#" class="text-custom-link">Leer más...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://img.freepik.com/vector-premium/repartidor-mapa_24911-69150.jpg"
+                        class="card-img-top noticia-img-fit" alt="Delivery en mapa">
+                    <div class="card-body">
+                        <small class="text-muted">Abril 25, 2025</small>
+                        <h5 class="card-title text-uppercase">¡Tenemos Delivery! Llegamos a todos los cerros</h5>
+                        <p class="card-text">Porque entendemos que estos son tiempos de despacho, sumamos esta excelente
+                            alternativa de lunes a sábado para toda la ciudad.</p>
+                        <a href="#" class="text-custom-link">Leer más...</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="container mb-5">
+        <h2 class="text-center mb-4 header-titulo" id="listaProductos">Catálogo</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card pb-4" data-producto-id="1">
+                    <img src="assets/img/1.jpg" class="card-img-top producto-img-fit" alt="Pan de Pascua">
+                    <div class="card-body">
+                        <h5 class="card-title">Pan de Pascua</h5>
+                        <p class="card-text">$5.500</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="1">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card pb-4" data-producto-id="2">
+                    <img src="assets/img/2.jpg" class="card-img-top producto-img-fit" alt="Tartaleta de frutas">
+                    <div class="card-body">
+                        <h5 class="card-title">Tartaleta de frutas</h5>
+                        <p class="card-text">$15.000</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="2">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card" data-producto-id="3">
+                    <img src="assets/img/3.jpg" class="card-img-top producto-img-fit"
+                        alt="Panqueque chocolate negro frambuesa y manjar">
+                    <div class="card-body">
+                        <h5 class="card-title">Panqueque chocolate y frambuesar</h5>
+                        <p class="card-text">$21.500</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="3">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card pb-4 data-producto-id="4">
+                    <img src="assets/img/4.jpg" class="card-img-top producto-img-fit" alt="Torta chocolate paris">
+                    <div class="card-body">
+                        <h5 class="card-title">Torta chocolate paris</h5>
+                        <p class="card-text">$23.000</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="4">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card pb-4" data-producto-id="5">
+                    <img src="assets/img/5.jpg" class="card-img-top producto-img-fit" alt="Torta merengue lúcuma">
+                    <div class="card-body">
+                        <h5 class="card-title">Torta merengue lúcuma</h5>
+                        <p class="card-text">$24.000</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="5">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card producto-card pb-4" data-producto-id="6">
+                    <img src="assets/img/6.jpg" class="card-img-top producto-img-fit" alt="Torta milhoja tradicional">
+                    <div class="card-body">
+                        <h5 class="card-title">Torta milhoja tradicional</h5>
+                        <p class="card-text">$25.500</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success btn-comprar" data-producto-id="6">
+                                <i class="fas fa-shopping-bag"></i> Comprar
+                            </button>
+                            <button class="btn btn-outline-danger btn-favorito" data-favorito="false">
+                                <i class="far fa-heart"></i> Añadir a Favoritos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+
+
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+        <div id="toastMensaje" class="toast text-white border-0" role="alert" aria-live="assertive" aria-atomic="true"
+            data-bs-autohide="true" data-bs-delay="3000">
+            <div class="d-flex">
+                <div class="toast-body" id="toastBody"></div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5" id="contacto">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-custom-title">📍 Búscanos</h5>
+                    <p>
+                        Fijo (2) 2222 54 73<br>
+                        Móvil <a href="tel:+56935495744" class="text-white">+(56) 9 354 957 44</a><br>
+                        Email: <a href="mailto:info@pasteleriaitaliana.cl"
+                            class="text-white">info@pasteleriaitaliana.cl</a><br>
+                        von Schoeders 273 , Viña del mar <br>
+                        Lunes a Sábado 09:30 - 19:30<br>
+                        Domingo -cerrado.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-custom-title"> Navega</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-white text-decoration-none" href="#">Home</a></li>
+                        <li><a class="text-white text-decoration-none" href="#nosotros">Nosotros</a></li>
+                        <li><a class="text-white text-decoration-none" href="#listaProductos">Catálogo</a></li>
+                        <li><a class="text-white text-decoration-none" href="#">Delivery</a></li>
+                        <li><a class="text-white text-decoration-none" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-custom-title"> Síguenos</h5>
+                    <a href="#" class="text-white footer-social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white footer-social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white footer-social-icon"><i class="fab fa-twitter"></i></a>
+
+                    <h5 class="mt-3 text-custom-title"> Ubicación (Von Schoeders #273)</h5>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3345.9189917528353!2d-71.55112182470642!3d-33.02987827011933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9689e13d9426f041%3A0x86617a26244f6a25!2sVon%20Schroeders%20273%2C%202580020%20Vi%C3%B1a%20del%20Mar%2C%20Valpara%C3%ADso!5e0!3m2!1ses!2scl!4v1703126085189!5m2!1ses!2scl"
+                        width="100%" height="150" style="border:0; border-radius: 8px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+        <p class="text-center mb-0 text-secondary">© 2025 "Pastelería Italiana" todos los derechos reservados diseño
+            creado por fusión grupos 1 y 4. </p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/56987901080" class="whatsapp-float whatsapp-float-round">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
